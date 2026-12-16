@@ -2,7 +2,7 @@
 
 **Nom et prénom :** N'DRI Affoue Rolly
 
-**Groupe :** 3 — L3 MIAGE
+**Groupe :** 3 - L3 MIAGE
 
 ## Projet : Boutique
 
